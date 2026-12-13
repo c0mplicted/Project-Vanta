@@ -1,0 +1,37 @@
+# User media and generated exports
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.wav
+*.mp3
+*.png.tmp
+inspection/
+output/
+exports/
+
+# Local builds, installers, and runtime dependencies
+dist/
+build/
+payload/
+runtime/
+pydeps/
+HandBrake/
+ffmpeg.exe
+esrgan/
+rife/
+*.exe
+*.dll
+*.zip
+*.iss
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
